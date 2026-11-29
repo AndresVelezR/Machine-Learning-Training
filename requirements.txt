@@ -1,0 +1,15 @@
+jupyter
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+torch
+torchvision
+tensorflow   # solo para keras.datasets.mnist en el notebook 08
+emnist
+sympy
+tqdm
+requests
+pillow
