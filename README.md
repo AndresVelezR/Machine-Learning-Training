@@ -1,4 +1,4 @@
-# Machine Learning Training
+# ML From Scratch
 
 Core data science and machine learning concepts **implemented from scratch** across 11 Jupyter notebooks — from pandas and data
 visualization up to a LeNet-5 CNN in PyTorch and a DPLL SAT solver.
@@ -25,8 +25,8 @@ softmax, gradient descent…), then compare it against the reference library (sc
 ## Getting started
 
 ```bash
-git clone https://github.com/AndresVelezR/Machine-Learning-Training.git
-cd Machine-Learning-Training
+git clone https://github.com/AndresVelezR/ml-from-scratch.git
+cd ml-from-scratch
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 jupyter lab
