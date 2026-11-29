@@ -1,8 +1,8 @@
-# Datasets que los notebooks descargan solos (torchvision / keras / emnist)
+# Datasets the notebooks download automatically (torchvision / keras / emnist)
 data/
 **/data/mnist/
 
-# Entornos y cachés
+# Environments and caches
 .venv/
 venv/
 env/
@@ -10,7 +10,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 
-# Artefactos de compilar Glucose (notebook 12)
+# Glucose build artifacts (notebook 12)
 notebooks/12-dpll-sat-solver/glucose-4.2.1/
 *.cnf.out
 

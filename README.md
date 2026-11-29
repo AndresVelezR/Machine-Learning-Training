@@ -1,28 +1,28 @@
 # Machine Learning Training
 
-Fundamentos de ciencia de datos y machine learning **implementados desde cero**, en 11 notebooks de Jupyter que van de pandas y visualización
-hasta una CNN (LeNet-5) en PyTorch y un solucionador SAT (DPLL).
+Core data science and machine learning concepts **implemented from scratch** across 11 Jupyter notebooks — from pandas and data
+visualization up to a LeNet-5 CNN in PyTorch and a DPLL SAT solver.
 
-La idea de cada notebook es la misma: primero se implementa el algoritmo a mano con NumPy (convolución, sigmoide, max-pooling,
-softmax, descenso de gradiente…) y después se compara con la librería de referencia (scikit-learn, OpenCV, PyTorch), en resultados y en tiempo.
+Every notebook follows the same approach: first implement the algorithm by hand with NumPy (convolution, sigmoid, max-pooling,
+softmax, gradient descent…), then compare it against the reference library (scikit-learn, OpenCV, PyTorch) in both results and runtime.
 
-## Contenido
+## Contents
 
-| # | Notebook | Qué se hace | Herramientas |
+| # | Notebook | What it covers | Tools |
 |---|---|---|---|
-| 02 | [Visualización de datos](notebooks/02-data-visualization/02-data-visualization.ipynb) | EDA de costos de seguros médicos: histogramas, densidad, violín, box plots y barras agrupadas por fumador, región y sexo. | pandas, matplotlib, seaborn |
-| 03 | [Repaso de Python](notebooks/03-python-review/03-python-review.ipynb) | Comprensión de listas, diccionarios, lectura de archivos y conteo de frecuencias sobre datos de vivienda. | Python, pandas |
-| 04 | [NumPy y regresión lineal](notebooks/04-numpy-linear-regression/04-numpy-linear-regression.ipynb) | Operaciones matriciales con NumPy y regresión lineal con visualización de la recta y los residuos. | NumPy, scikit-learn |
-| 05 | [Limpieza y transformación de datos](notebooks/05-data-wrangling-pandas/05-data-wrangling-pandas.ipynb) | Filtrado, métricas derivadas, agregaciones, ordenamiento y valores faltantes (libros de Goodreads y datos diarios de COVID-19). | pandas |
-| 06 | [Regresión logística desde cero](notebooks/06-logistic-regression-from-scratch/06-logistic-regression-from-scratch.ipynb) | Sigmoide, actualización por gradiente y frontera de decisión implementadas a mano; comparación con `LogisticRegression`. | NumPy, scikit-learn |
-| 07 | [Filtros de imagen y convolución](notebooks/07-image-filtering-convolution/07-image-filtering-convolution.ipynb) | Convolución con bucles: filtro de media, enfoque y gradientes; detección de bordes con Sobel. | NumPy, OpenCV |
-| 08 | [Esquinas de Harris y clasificación](notebooks/08-harris-corners-feature-classification/08-harris-corners-feature-classification.ipynb) | Detector de Harris, convolución vectorizada (bucle vs. NumPy, en tiempo) y clasificación de imágenes con mapas de características manuales. | OpenCV, NumPy |
-| 09 | [Capas de una CNN desde cero](notebooks/09-cnn-layers-from-scratch/09-cnn-layers-from-scratch.ipynb) | Convolución, ReLU, max-pooling, capa lineal y softmax a mano, validadas contra `torch.nn` y comparadas en tiempo. | NumPy, PyTorch |
-| 10 | [LeNet-5 en MNIST](notebooks/10-lenet5-mnist-pytorch/10-lenet5-mnist-pytorch.ipynb) | Arquitectura LeNet-5 capa por capa, entrenada 10 épocas: **98,26 % de exactitud** en el conjunto de prueba (10.000 imágenes). | PyTorch, torchvision |
-| 11 | [Lógica proposicional y SAT](notebooks/11-propositional-logic-sat/11-propositional-logic-sat.ipynb) | Fórmulas y satisfacibilidad con SymPy, recursión (Fibonacci y su costo) y búsqueda en profundidad. | SymPy |
-| 12 | [Solucionador SAT DPLL](notebooks/12-dpll-sat-solver/12-dpll-sat-solver.ipynb) | Lectura de CNF en DIMACS, propagación unitaria, eliminación de literales puros y DPLL completo; comparación con el solver Glucose. | Python, Glucose |
+| 02 | [Data visualization](notebooks/02-data-visualization/02-data-visualization.ipynb) | EDA of medical insurance costs: histograms, density and violin plots, box plots and grouped bar charts by smoker status, region and sex. | pandas, matplotlib, seaborn |
+| 03 | [Python review](notebooks/03-python-review/03-python-review.ipynb) | List comprehensions, dictionaries, file I/O and frequency counting on housing data. | Python, pandas |
+| 04 | [NumPy & linear regression](notebooks/04-numpy-linear-regression/04-numpy-linear-regression.ipynb) | Matrix operations with NumPy and linear regression with fitted line and residual visualization. | NumPy, scikit-learn |
+| 05 | [Data wrangling](notebooks/05-data-wrangling-pandas/05-data-wrangling-pandas.ipynb) | Filtering, derived metrics, aggregations, sorting and missing values (Goodreads books and daily COVID-19 data). | pandas |
+| 06 | [Logistic regression from scratch](notebooks/06-logistic-regression-from-scratch/06-logistic-regression-from-scratch.ipynb) | Sigmoid, gradient updates and decision boundary implemented by hand; compared against scikit-learn's `LogisticRegression`. | NumPy, scikit-learn |
+| 07 | [Image filtering & convolution](notebooks/07-image-filtering-convolution/07-image-filtering-convolution.ipynb) | Loop-based convolution: mean, sharpening and gradient filters; Sobel edge detection. | NumPy, OpenCV |
+| 08 | [Harris corners & feature classification](notebooks/08-harris-corners-feature-classification/08-harris-corners-feature-classification.ipynb) | Harris corner detector, vectorized convolution (loop vs. NumPy runtime) and image classification with hand-crafted feature maps. | OpenCV, NumPy |
+| 09 | [CNN layers from scratch](notebooks/09-cnn-layers-from-scratch/09-cnn-layers-from-scratch.ipynb) | Convolution, ReLU, max-pooling, linear and softmax layers by hand, validated against `torch.nn` and benchmarked. | NumPy, PyTorch |
+| 10 | [LeNet-5 on MNIST](notebooks/10-lenet5-mnist-pytorch/10-lenet5-mnist-pytorch.ipynb) | LeNet-5 built layer by layer and trained for 10 epochs: **98.26% test accuracy** (10,000 images). | PyTorch, torchvision |
+| 11 | [Propositional logic & SAT](notebooks/11-propositional-logic-sat/11-propositional-logic-sat.ipynb) | Formulas and satisfiability with SymPy, recursion (Fibonacci and its cost) and depth-first search. | SymPy |
+| 12 | [DPLL SAT solver](notebooks/12-dpll-sat-solver/12-dpll-sat-solver.ipynb) | DIMACS CNF parsing, unit propagation, pure literal elimination and the full DPLL algorithm; compared against the Glucose solver. | Python, Glucose |
 
-## Cómo ejecutarlo
+## Getting started
 
 ```bash
 git clone https://github.com/AndresVelezR/Machine-Learning-Training.git
@@ -32,16 +32,16 @@ pip install -r requirements.txt
 jupyter lab
 ```
 
-- Los datasets pequeños vienen en la carpeta de cada notebook. MNIST/EMNIST se descargan solos la primera vez (notebooks 02, 08 y 10).
-- El notebook 12 incluye el código fuente de Glucose 4.2.1 (`glucose-4.2.1.zip`); se compila con `make` desde el propio notebook.
-  Las fórmulas de prueba (`randcnf/`) no están en el repositorio: pon tus archivos `.cnf` en esa carpeta para correr la comparación.
+- Small datasets live next to each notebook. MNIST/EMNIST are downloaded automatically on first run (notebooks 02, 08 and 10).
+- Notebook 12 ships the Glucose 4.2.1 source (`glucose-4.2.1.zip`) and builds it with `make` from inside the notebook.
+  The benchmark formulas (`randcnf/`) are not included: drop your own `.cnf` files into that folder to run the comparison.
 
-## Qué muestra este repositorio
+## Highlights
 
-- Entender qué hay **dentro** de los modelos y no solo llamarlos: cada pieza se programa y se verifica contra la implementación de referencia.
-- Medir: comparaciones de tiempo bucle → NumPy → PyTorch, y DPLL frente a un solver industrial.
-- Flujo completo de datos: carga, limpieza, EDA, modelado y visualización.
+- Understanding what happens **inside** the models, not just calling them: every building block is coded and checked against a reference implementation.
+- Measuring: runtime comparisons loop → NumPy → PyTorch, and DPLL vs. an industrial SAT solver.
+- End-to-end data workflow: loading, cleaning, EDA, modeling and visualization.
 
 ---
 
-Autor: **Andrés Vélez Rendón** · [GitHub](https://github.com/AndresVelezR)
+Author: **Andrés Vélez Rendón** · [GitHub](https://github.com/AndresVelezR)

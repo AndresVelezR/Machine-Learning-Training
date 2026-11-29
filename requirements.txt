@@ -7,7 +7,7 @@ scikit-learn
 opencv-python
 torch
 torchvision
-tensorflow   # solo para keras.datasets.mnist en el notebook 08
+tensorflow   # only for keras.datasets.mnist in notebook 08
 emnist
 sympy
 tqdm
